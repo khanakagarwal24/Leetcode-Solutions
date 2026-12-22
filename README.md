@@ -27,6 +27,7 @@ Daily DSA practice to master problem-solving patterns.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [1051-height-checker](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/1051-height-checker) |
@@ -43,6 +44,7 @@ Daily DSA practice to master problem-solving patterns.
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0414-third-maximum-number](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0766-toeplitz-matrix) |
@@ -69,6 +71,7 @@ Daily DSA practice to master problem-solving patterns.
 | ------- |
 | [0001-two-sum](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -82,6 +85,7 @@ Daily DSA practice to master problem-solving patterns.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -90,6 +94,7 @@ Daily DSA practice to master problem-solving patterns.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/khanakagarwal24/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 ## Simulation
 |  |
 | ------- |
